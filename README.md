@@ -70,18 +70,26 @@ I'm a **Junior Flutter Developer** from Karachi, Pakistan, passionate about buil
 
 ## 📈 Contribution Activity
 
+<h3 align="center">📈 Contribution Activity Graph</h3>
+
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muneebsheikh-developer&bg_color=0d1117&color=00d6a0&line=00d6a0&point=ffffff&area=true&hide_border=true&custom_title=Muneeb's%20Contribution%20Graph" width="100%" alt="Contribution activity graph" />
-
+  <img
+    src="https://gitshine.com/graph?username=muneebsheikh-developer&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity"
+    alt="Contribution Activity Graph"
+    width="100%"
+  />
 </div>
 
 ## 🏆 GitHub Trophies
 
+<h3 align="center">🏆 GitHub Trophies</h3>
+
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=muneebsheikh-developer&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies" />
-
+  <img
+    src="https://gitshine.com/trophy?username=muneebsheikh-developer&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10"
+    alt="GitHub Trophies"
+    width="100%"
+  />
 </div>
 
 ## 🤝 Let's Connect
