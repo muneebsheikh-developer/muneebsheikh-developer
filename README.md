@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile.png" width="170" alt="Muhammad Muneeb" />
+<img src="./profile/profile.png" width="170" alt="Muhammad Muneeb" />
 
 # Muhammad Muneeb
 
