@@ -123,7 +123,7 @@
 
 <br/><br/>
 
-📱 **WhatsApp:** +92 XXX XXXXXXX &nbsp;|&nbsp; 📧 **Gmail:** muneebdeveloper321@gmail.com &nbsp;|&nbsp; 🐙 **GitHub:** [@muneebsheikh-developer](https://github.com/muneebsheikh-developer)
+📱 **WhatsApp:** +92 3223258784 &nbsp;|&nbsp; 📧 **Gmail:** muneebdeveloper321@gmail.com &nbsp;|&nbsp; 🐙 **GitHub:** [@muneebsheikh-developer](https://github.com/muneebsheikh-developer)
 
 </div>
 
