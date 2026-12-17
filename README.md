@@ -1,51 +1,98 @@
-Muhammad Muneeb | Flutter Developer
-<div align="center"><img src="./profile.jpg" width="180" alt="Muhammad Muneeb Profile Picture" /><h1>Muhammad Muneeb</h1><h3>💚 Flutter &amp; Dart Developer</h3><p><strong>Building Cross-Platform Mobile Applications</strong></p><a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=00E5A8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Muneeb;Flutter+%26+Dart+Developer;Building+Cross-Platform+Mobile+Apps;Learning+State+Management+%26+Backend" alt="Typing SVG" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=muneebsheikh-developer&amp;label=Profile%20Views&amp;color=00C896&amp;style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/muneebsheikh-developer?tab=followers">
-  <img src="https://img.shields.io/github/followers/muneebsheikh-developer?style=for-the-badge&amp;logo=github&amp;color=00C896" alt="Followers" />
-</a>
-<a href="https://github.com/muneebsheikh-developer?tab=repositories">
-  <img src="https://img.shields.io/badge/Public%20Repositories-GitHub-00C896?style=for-the-badge&amp;logo=github" alt="Repositories" />
-</a></div>👨‍💻 About Me
-- 🔭 Currently working on Kharcha App
-- 🌱 Currently learning Flutter State Management & Backend Integration
-- 💬 Ask me about Cross-Platform Mobile App Development & Responsive UI
-- 📫 Reach me at muneebdeveloper321@gmail.com
+<div align="center">
+
+<img src="./profile.png" width="170" alt="Muhammad Muneeb" />
+
+# Muhammad Muneeb
+
+### Flutter Developer · Dart · Firebase
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00D6A0&center=true&vCenter=true&width=620&lines=Building+beautiful+Flutter+apps;Turning+ideas+into+mobile+experiences;Always+learning%2C+always+building" alt="Typing SVG" />
+</p>
+
+<p>
+  <a href="https://github.com/muneebsheikh-developer">
+    <img src="https://komarev.com/ghpvc/?username=muneebsheikh-developer&label=PROFILE%20VIEWS&color=00C896&style=for-the-badge" alt="Profile views" />
+  </a>
+  <a href="https://github.com/muneebsheikh-developer?tab=followers">
+    <img src="https://img.shields.io/github/followers/muneebsheikh-developer?label=FOLLOWERS&style=for-the-badge&color=00C896" alt="GitHub followers" />
+  </a>
+</p>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muneebsheikh-developer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muneeb-sheikh-a8b150451/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muneebdeveloper321@gmail.com)
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm a **Junior Flutter Developer** from Karachi, Pakistan, passionate about building clean, responsive and useful mobile applications.
+
+- 🔭 Currently working on **[Kharcha App](https://github.com/muneebsheikh-developer/Kharcha-App-DSTP-Project)**
+- 🌱 Learning **Flutter state management, API integration and backend development**
+- 💡 Interested in **cross-platform mobile apps and responsive UI**
+- 📫 Contact: **[muneebdeveloper321@gmail.com](mailto:muneebdeveloper321@gmail.com)**
 - ⚡ Fun fact: I turn coffee into Flutter widgets ☕
-🛠️ Languages & Tools
-<div align="center"><a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,cpp,html,css,git,github,figma,postman&amp;perline=10" alt="Languages and Tools" />
-</a></div>📊 GitHub Analytics
-<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=muneebsheikh-developer&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub Stats" /><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneebsheikh-developer&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Top Languages" /></div>🔥 Contribution Streak
-<div align="center"><img src="https://streak-stats.demolab.com/?user=muneebsheikh-developer&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Contribution Streak" /></div>📈 Contribution Activity Graph
-<div align="center"><img src="https://gitshine.com/graph?username=muneebsheikh-developer&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%" /></div>🏆 GitHub Trophies
-<div align="center"><img src="https://gitshine.com/trophy?username=muneebsheikh-developer&amp;theme=onedark&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;column=7" alt="GitHub Trophies" width="100%" /></div>🟩 Contribution Graph
-<div align="center"><img src="https://ghchart.rshah.org/00C896/muneebsheikh-developer" alt="GitHub Contribution Graph" width="100%" /></div>🚀 Featured Projects
-<div align="center"><a href="https://github.com/muneebsheikh-developer/Kharcha-App-DSTP-Project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=muneebsheikh-developer&amp;repo=Kharcha-App-DSTP-Project&amp;theme=tokyonight&amp;hide_border=true" alt="Kharcha App" />
-</a></div>🤝 Connect With Me
-<div align="center"><a href="https://wa.me/923223258784">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp" />
-</a>
-<a href="mailto:muneebdeveloper321@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" />
-</a>
-<a href="https://github.com/muneebsheikh-developer">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/muneeb-sheikh-a8b150451/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,cpp,html,css,git,github,figma,postman&perline=5)](https://skillicons.dev)
+
+</div>
+
+## 🚀 Featured Project
+
+<div align="center">
+
+<a href="https://github.com/muneebsheikh-developer/Kharcha-App-DSTP-Project">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=muneebsheikh-developer&repo=Kharcha-App-DSTP-Project&theme=tokyonight&hide_border=true" alt="Kharcha App repository card" />
 </a>
 
+</div>
 
-📱 WhatsApp: +92 3223258784
+## 📊 GitHub Statistics
 
-📧 Gmail: muneebdeveloper321@gmail.com
+<div align="center">
 
-🐙 GitHub: @muneebsheikh-developer
-</div><div align="center">⭐ If you like my work, consider giving my repositories a star! ⭐
-💚 Thanks for visiting my profile!
-Dream Big | Code Better | Keep Building 🚀
-</div><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:020617,50:064e3b,100:020617&amp;height=120&amp;section=footer" width="100%" alt="Footer" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=muneebsheikh-developer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneebsheikh-developer&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=muneebsheikh-developer&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=muneebsheikh-developer&bg_color=0d1117&color=00d6a0&line=00d6a0&point=ffffff&area=true&hide_border=true&custom_title=Muneeb's%20Contribution%20Graph" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=muneebsheikh-developer&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies" />
+
+</div>
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923223258784)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muneebdeveloper321@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muneebsheikh-developer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muneeb-sheikh-a8b150451/)
+
+**Dream Big · Code Better · Keep Building 💚**
+
+</div>
