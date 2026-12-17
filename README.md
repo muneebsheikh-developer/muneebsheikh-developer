@@ -4,9 +4,7 @@
 
 \<div align="center">
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5A8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00E5A8\&center=true\&vCenter=true\&width=650\&lines=Hi+%F0%9F%91%8B%2C+I)'m+Muhammad+Muneeb;Flutter+%26+Dart+Developer;Building+Cross-Platform+Mobile+Apps;Learning+State+Management+%26+Backend" alt="Typing SVG" />
-\</a>
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5A8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00E5A8\&center=true\&vCenter=true\&width=650\&lines=Hi+%F0%9F%91%8B%2C+I)'m+Muhammad+Muneeb;Flutter+%26+Dart+Developer;Building+Cross-Platform+Mobile+Apps;Learning+State+Management+%26+Backend" alt="Typing SVG" /> \</a>
 
 \<br/>
 
