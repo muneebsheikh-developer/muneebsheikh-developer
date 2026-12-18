@@ -41,7 +41,7 @@ I'm a **Junior Flutter Developer** from Karachi, Pakistan, passionate about buil
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,cpp,html,css,git,github,figma,postman&perline=5)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,html,css,git,github,figma,postman&perline=5)](https://skillicons.dev)
 
 </div>
 
