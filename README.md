@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./profile/profile.png" width="170" alt="Muhammad Muneeb" />
@@ -11,12 +12,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/muneebsheikh-developer">
-    <img src="https://komarev.com/ghpvc/?username=muneebsheikh-developer&label=PROFILE%20VIEWS&color=00C896&style=for-the-badge" alt="Profile views" />
-  </a>
-  <a href="https://github.com/muneebsheikh-developer?tab=followers">
-    <img src="https://img.shields.io/github/followers/muneebsheikh-developer?label=FOLLOWERS&style=for-the-badge&color=00C896" alt="GitHub followers" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=muneebsheikh-developer&label=PROFILE%20VIEWS&color=00C896&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/muneebsheikh-developer?label=FOLLOWERS&style=for-the-badge&color=00C896" alt="GitHub followers" />
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muneebsheikh-developer)
@@ -43,44 +40,45 @@ I'm a **Junior Flutter Developer** from Karachi, Pakistan, passionate about buil
 
 [![My Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,html,css,git,github,figma,postman&perline=5)](https://skillicons.dev)
 
+</div>
 
+---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muneebsheikh-developer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneebsheikh-developer&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=muneebsheikh-developer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
 
-<br/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=muneebsheikh-developer&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com?user=muneebsheikh-developer&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<br/><br/>
+
+<img width="60%" src="https://streak-stats.demolab.com?user=muneebsheikh-developer&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
+
+---
 
 ## 📈 Contribution Activity
 
-<h3 align="center">📈 Contribution Activity Graph</h3>
-
 <div align="center">
-  <img
-    src="https://gitshine.com/graph?username=muneebsheikh-developer&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity"
-    alt="Contribution Activity Graph"
-    width="100%"
-  />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=muneebsheikh-developer&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+
 </div>
+
+---
 
 ## 🏆 GitHub Trophies
 
-<h3 align="center">🏆 GitHub Trophies</h3>
-
 <div align="center">
-  <img
-    src="https://gitshine.com/trophy?username=muneebsheikh-developer&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10"
-    alt="GitHub Trophies"
-    width="100%"
-  />
+
+<img src="https://github-profile-trophy.vercel.app/?username=muneebsheikh-developer&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" alt="GitHub Trophies" />
+
 </div>
+
+---
 
 ## 🤝 Let's Connect
 
