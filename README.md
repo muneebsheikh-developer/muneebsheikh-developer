@@ -43,7 +43,7 @@ I'm passionate about developing cross-platform mobile applications using Flutter
 - 🔥 Exploring **Firebase, REST APIs and GetX**
 - 🎯 Goal: Become a Professional Flutter & Backend Developer
 - 💬 Interested in collaborating on Flutter projects.
-- 📧 Email: muneebdeveloper321@gmail.com
+- 📧 Email: [muneebdeveloper321@gmail.com](mailto:muneebdeveloper321@gmail.com)
 
 ---
 
@@ -104,9 +104,12 @@ An expense tracking application built with Flutter, featuring expense management
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muneebsheikh-developer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneebsheikh-developer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+<a href="https://github.com/muneebsheikh-developer">
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=muneebsheikh-developer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+</a>
+<a href="https://github.com/muneebsheikh-developer">
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=muneebsheikh-developer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+</a>
 
 <br/><br/>
 
@@ -130,7 +133,7 @@ An expense tracking application built with Flutter, featuring expense management
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=muneebsheikh-developer&theme=onedark&no-frame=true&no-bg=true&column=4" width="100%" alt="GitHub Trophies"/>
+<img src="https://trophy.ryglcloud.net/?username=muneebsheikh-developer&theme=onedark&no-frame=true&no-bg=true&column=4" width="100%" alt="GitHub Trophies"/>
 
 </div>
 
@@ -162,15 +165,12 @@ I'm always interested in connecting with developers, learning new technologies, 
 <a href="https://github.com/muneebsheikh-developer">
 <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
-
 <a href="https://www.linkedin.com/in/muneeb-sheikh-a8b150451/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
-
 <a href="https://wa.me/923223258784">
 <img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp" alt="WhatsApp"/>
 </a>
-
 <a href="mailto:muneebdeveloper321@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Email_Me-D14836?style=for-the-badge&logo=gmail" alt="Email"/>
 </a>
