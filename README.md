@@ -70,13 +70,15 @@ I'm a **Junior Flutter Developer** from Karachi, Pakistan, passionate about buil
 
 ---
 
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=muneebsheikh-developer&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=muneebsheikh-developer&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" alt="GitHub Trophies" />
 
 </div>
+
 
 ---
 
