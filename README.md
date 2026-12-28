@@ -43,17 +43,7 @@ I'm a **Junior Flutter Developer** from Karachi, Pakistan, passionate about buil
 
 [![My Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,html,css,git,github,figma,postman&perline=5)](https://skillicons.dev)
 
-</div>
 
-## 🚀 Featured Project
-
-<div align="center">
-
-<a href="https://github.com/muneebsheikh-developer/Kharcha-App-DSTP-Project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=muneebsheikh-developer&repo=Kharcha-App-DSTP-Project&theme=tokyonight&hide_border=true" alt="Kharcha App repository card" />
-</a>
-
-</div>
 
 ## 📊 GitHub Statistics
 
